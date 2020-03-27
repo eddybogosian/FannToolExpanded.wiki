@@ -2,8 +2,22 @@
 
 This is a non-exhaustive list of FannToolExpanded features. These include not only added features but also already existing features from the original project.
 
-
 ***
+### Data Processing
+Data Processing is one of the best tools available in FannToolExpanded. The FANN library requires a specific format for the data:
+The first line must be the number of Rows, followed by the number of inputs, and then the number of outputs.
+The second line starts with all the inputs and the next line the output. Then again a line with inputs and the following line with the output.
+
+You can automatically export your data from its source in this format or just use the Data Processing tool. With it, you will be asked to point the program to your full data set, then you set the number of inputs, select if you want the Data to be Shuffled if it needs to be Scaled, what fraction of the full data set will be split between Training Data and Testing data. You can then set the Data File Name Stem.
+Following this, you can set the minimum and maximum input values, which can be -1 to 1, 0 to 1 or any combination thereof.
+Finally, you are shown a histogram of the values between the maximum and minimum or a time series view.
+
+Just click "Write Data Files" and two files will be created, one ending in .train and the other in .test. As their extensions imply, the .train should be selected in the Training Data File and the .test in the Test Date File.
+
+REMEMBER!
+When using the testing feature, be sure to turn on the "Overtraining Caution System". It can be found in the "Fine Tuning" tab.
+
+
 ### Log
 The log outputs current Epoch, Training Error and if set Testing Error. Not only that, but it will also show you the up-to-date results of Detection Functions.
 
