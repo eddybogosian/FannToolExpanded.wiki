@@ -5,6 +5,20 @@ This is a non-exhaustive list of FannToolExpanded features. These include not on
 
 ***
 
+### Fine Tuning Options
+The Fine Tuning tab contains the parameters which are going to be used during training and testing. Here's a brief explanation:
+
+* Desired Error (MSE)
+* Bit Fail Limit
+* Connection Rate
+* Learning Rate
+* Initialize the weights
+This will create random weights for the connections in the Neural Network
+* Overtraining Caution System
+Turning this option on will mean that the FannToolExpanded will both train and test the Neural Network. You must have a test file for this to work.
+* Shuffle Train Data
+Selecting this will make the program shuffle the lines in your training data set. This will only shift lines not the inputs.
+
 ### Detect Functions
 There are two detect functions, Optimum Training Algorithm, and Optimum Activation Function.
 
