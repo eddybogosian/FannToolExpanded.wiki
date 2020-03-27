@@ -8,8 +8,7 @@ This is a non-exhaustive list of FannToolExpanded features. These include not on
 The log outputs current Epoch, Training Error and if set Testing Error. Not only that, but it will also show you the up-to-date results of Detection Functions.
 
 ### Graphic
-The "Graphic" tab contains the graph showing the evolution of 
-
+The "Graphic" tab contains the graph showing the evolution of the training error rate through the training epochs.
 
 ### Fine Tuning Options
 The Fine Tuning tab contains the parameters which are going to be used during training and testing. Here's a brief explanation:
@@ -34,6 +33,11 @@ This will create random weights for the connections in the Neural Network
 Turning this option on will mean that the FannToolExpanded will both train and test the Neural Network. You must have a test file for this to work.
 * Shuffle Train Data
 Selecting this will make the program shuffle the lines in your training data set. This will only shift lines, not the inputs.
+
+
+### Cascade Tuning
+These are the options for the Cascade Training Method.
+
 
 ### Detect Functions
 There are two detect functions, Optimum Training Algorithm, and Optimum Activation Function.
