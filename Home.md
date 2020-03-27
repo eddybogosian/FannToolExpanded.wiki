@@ -5,4 +5,7 @@ Welcome to the FannToolExpanded wiki!
 * What is FANN?
 
 ## Getting Started with FannToolExpanded
-* What's changed?
+* FannTool or FannToolExpanded?
+* FannToolExpanded Features
+
+## Upcoming Features
