@@ -6,6 +6,6 @@ Welcome to the FannToolExpanded wiki!
 
 ## Getting Started with FannToolExpanded
 * [FannTool or FannToolExpanded?](https://github.com/eddybogosian/FannToolExpanded/wiki/FannTool-or-FannToolExpanded%3F)
-* FannToolExpanded Features
+* [FannToolExpanded Features](https://github.com/eddybogosian/FannToolExpanded/wiki/FannToolExpanded-Features)
 
 ## Upcoming Features
