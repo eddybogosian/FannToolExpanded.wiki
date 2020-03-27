@@ -4,6 +4,12 @@ This is a non-exhaustive list of FannToolExpanded features. These include not on
 
 
 ***
+### Log
+The log outputs current Epoch, Training Error and if set Testing Error. Not only that, but it will also show you the up-to-date results of Detection Functions.
+
+### Graphic
+The "Graphic" tab contains the graph showing the evolution of 
+
 
 ### Fine Tuning Options
 The Fine Tuning tab contains the parameters which are going to be used during training and testing. Here's a brief explanation:
@@ -12,12 +18,22 @@ The Fine Tuning tab contains the parameters which are going to be used during tr
 * Bit Fail Limit
 * Connection Rate
 * Learning Rate
+* Error Function
+* Hidden Activation Steepness
+* Output Activation Steepness
+* Momentum
+* Quickdrop Decay Factor
+* Quickdrop Mu Factor
+* RPROP Increase Factor
+* RPROP Decrease Factor
+* RPROP Minimum Step-Size
+* RPROP Maximum Step-Size
 * Initialize the weights
 This will create random weights for the connections in the Neural Network
 * Overtraining Caution System
 Turning this option on will mean that the FannToolExpanded will both train and test the Neural Network. You must have a test file for this to work.
 * Shuffle Train Data
-Selecting this will make the program shuffle the lines in your training data set. This will only shift lines not the inputs.
+Selecting this will make the program shuffle the lines in your training data set. This will only shift lines, not the inputs.
 
 ### Detect Functions
 There are two detect functions, Optimum Training Algorithm, and Optimum Activation Function.
